@@ -1,0 +1,5 @@
+Java is easy
+Java is powerful
+Learn Java programming
+File handling in Java
+This is sample text
